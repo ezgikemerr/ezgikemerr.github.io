@@ -14,7 +14,7 @@ function project(title, type, trType, flower, tr, en, technologies, links = {}) 
 }
 const github='https://github.com/ezgikemerr/';
 projects.push(
- project('DebateCheck','Generative AI · RAG','Üretken Yapay Zekâ · RAG','daisy',
+ project('DebateCheck','Generative AI · RAG · Team Project','Üretken Yapay Zekâ · RAG · Ekip Projesi','daisy',
  ['Sağlık iddialarını PubMed kanıtlarıyla tartışan ve gerekçeli bir değerlendirme sunan çok ajanlı yapay zekâ uygulaması.',[
  ['Projede neler yapıldı?','RAG ile PubMed’den ilgili yayın özetleri ve kanıt pasajları getirildi. Gemini kullanan PRO ve CON ajanları, LangGraph ile yönetilen iki turda kaynaklara dayanarak tartıştı. Groq üzerinden çalışan hakem, argümanları ve çalışma kalitesini değerlendirerek gerekçeli bir karar sundu.'],
  ['Frontend · Streamlit','İddia girişi, işlem ilerlemesi, kaynaklı tartışma ve sonuç ekranı.'],['Backend / API · FastAPI','Kanıt getirme, tartışma ve hakem akışını çalıştırır. /verify/stream ilerlemeyi arayüze iletir. Streamlit ile aynı Docker tabanlı Render servisinde çalışır.'],['Ödül','UTS Applied NLP Showcase · People’s Choice Award.']]],
