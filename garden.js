@@ -123,8 +123,8 @@ for(const title of firstProjects){
 }
 projects.push(...remainingProjects);
 const $=s=>document.querySelector(s);
-let lang='tr',active=0,motion=!matchMedia('(prefers-reduced-motion: reduce)').matches;
-try {lang=localStorage.getItem('garden-lang')==='en'?'en':'tr';const pref=localStorage.getItem('garden-motion');if(pref!==null)motion=pref==='on'}catch{}
+let lang='en',active=0,motion=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+try {lang=localStorage.getItem('garden-lang')==='tr'?'tr':'en';const pref=localStorage.getItem('garden-motion');if(pref!==null)motion=pref==='on'}catch{}
 function save(key,value){try{localStorage.setItem(key,value)}catch{}}
 const specimens=$('#specimens'),list=$('#project-list'),dialog=$('#detail');
 function createGarden(){
